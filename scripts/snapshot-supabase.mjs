@@ -71,7 +71,9 @@ const mapBlog = row => ({
   author:   row.author,
   color:    row.color,
   content:  row.content,
-  ...(row.image ? { image: row.image } : {})
+  ...(row.image ? { image: row.image } : {}),
+  ...(row.seo_title ? { seoTitle: row.seo_title } : {}),
+  ...(row.meta_description ? { metaDescription: row.meta_description } : {})
 });
 
 const mapTeam = row => ({

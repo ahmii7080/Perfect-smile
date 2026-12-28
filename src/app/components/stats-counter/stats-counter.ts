@@ -12,7 +12,7 @@ import {
   selector: 'app-stats-counter',
   standalone: true,
   imports: [],
-  template: ` <span class="counter">{{ display() }}{{ suffix }}</span> `,
+  template: ` <span class="counter">{{ display() ?? target }}{{ suffix }}</span> `,
   styles: [
     `
       .counter {
@@ -33,7 +33,8 @@ export class StatsCounterComponent implements OnDestroy {
   @Input() duration = 1800;
   @Input() suffix = '';
 
-  display = signal(0);
+  /** Null until the count-up starts, so the server HTML shows the real target. */
+  display = signal<number | null>(null);
   private observer?: IntersectionObserver;
   private started = false;
   private host = inject(ElementRef);
@@ -44,6 +45,8 @@ export class StatsCounterComponent implements OnDestroy {
     // this to first paint in the browser, so prerender never tries to
     // construct an observer and the build log stays clean.
     afterNextRender(() => {
+      // Reduced-motion visitors keep the static final number.
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       this.observer = new IntersectionObserver(
         (entries) => {
           for (const entry of entries) {
@@ -54,7 +57,9 @@ export class StatsCounterComponent implements OnDestroy {
             }
           }
         },
-        { threshold: 0.4 },
+        // Start as the first pixel enters view, so the switch from the final
+        // number back to 0 is never seen.
+        { threshold: 0 },
       );
       this.observer.observe(this.host.nativeElement);
     });

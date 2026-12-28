@@ -108,8 +108,8 @@ export class BlogDetailPage implements OnInit {
     // the description is post-author-driven.
     const categoryKw = p.category.toLowerCase();
     this.seo.set({
-      title: p.title,
-      description: p.excerpt,
+      title: p.seoTitle || p.title,
+      description: p.metaDescription || p.excerpt,
       path,
       image: p.image,
       type: 'article',

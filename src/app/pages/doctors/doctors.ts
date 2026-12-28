@@ -37,7 +37,7 @@ export class DoctorsPage implements OnInit {
       // 70-char limit (SeoService adds " | The Perfect Smile" suffix).
       title: 'Dr. Muhammad Faizan Sheikh — Dentist in Faisalabad',
       description:
-        'Meet Dr. Muhammad Faizan Sheikh — BDS, multi-disciplinary dental specialist at The Perfect Smile Faisalabad. Diplomas in Crown & Bridge, Orthodontics and Implantology.',
+        'Meet Dr. Muhammad Faizan Sheikh — BDS, multi-disciplinary dental specialist at The Perfect Smile Faisalabad. Diplomas and certificates in Crown & Bridge, Orthodontics and Implantology.',
       path: '/doctors',
       keywords: [
         'best dentist in Faisalabad',

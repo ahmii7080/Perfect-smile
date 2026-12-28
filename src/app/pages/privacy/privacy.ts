@@ -27,7 +27,7 @@ export class PrivacyPage {
 
   readonly clinic = CLINIC_INFO;
   /** Effective-from date — bump whenever the policy materially changes. */
-  readonly lastUpdated = 'May 2026';
+  readonly lastUpdated = '28 December 2026';
 
   readonly breadcrumbs: BreadcrumbItem[] = [
     { label: 'Home', path: '/' },

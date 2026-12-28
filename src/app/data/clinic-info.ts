@@ -291,7 +291,7 @@ export const SITE_KEYWORDS = {
 export const LOCAL_FAQS = [
   {
     q: 'Who is the best dentist in Faisalabad?',
-    a: 'The Perfect Smile is led by Dr. Muhammad Faizan Sheikh — a multi-disciplinary specialist holding diplomas in Crown & Bridge, Orthodontics, and Implantology. Most patients describe us as the best dental clinic in Faisalabad because every treatment plan is delivered under one roof, with transparent pricing and unhurried, gentle care.'
+    a: 'The Perfect Smile is led by Dr. Muhammad Faizan Sheikh — a multi-disciplinary specialist with diplomas and certificates in Crown & Bridge, Orthodontics, and Implantology. Most patients describe us as the best dental clinic in Faisalabad because every treatment plan is delivered under one roof, with transparent pricing and unhurried, gentle care.'
   },
   {
     q: 'Where is The Perfect Smile dental clinic located?',
