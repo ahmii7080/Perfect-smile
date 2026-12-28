@@ -48,7 +48,7 @@ export class AboutPage {
     this.seo.set({
       title: 'About — Our Faisalabad Dental Clinic',
       description:
-        'Meet The Perfect Smile — a Faisalabad dental clinic led by Dr. Muhammad Faizan Sheikh, a multi-disciplinary specialist holding diplomas in Crown & Bridge, Orthodontics & Implantology.',
+        'Meet The Perfect Smile — a Faisalabad dental clinic led by Dr. Muhammad Faizan Sheikh, a multi-disciplinary specialist with diplomas and certificates in Crown & Bridge, Orthodontics & Implantology.',
       path: '/about',
       keywords: [
         'best dentist in Faisalabad',
@@ -89,7 +89,7 @@ export class AboutPage {
     {
       icon: 'fa-graduation-cap',
       title: 'Multi-Disciplinary Specialist',
-      desc: 'Three specialty diplomas — Crown & Bridge, Orthodontics, Implantology — under one roof.',
+      desc: 'Three diplomas and certificates — Crown & Bridge, Orthodontics, Implantology — under one roof.',
     },
     {
       icon: 'fa-shield-virus',
